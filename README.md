@@ -1,3 +1,7 @@
+# "Days of Christmas" event (Dec 1-25):  I will only be releasing an updated dat on the first two Sundays (6th and 13th), then a break of my own until the 25th after which I'll finish up anything outstanding.  This is my schedule, folks. Check the TP discord to find out what the daily gifts are. Help each other. 🎄
+
+---
+
 **Core archive size**: 1.70TB (ZStandard)  
 **Supplementary archive size**: 269GB (ZStandard)  
 update cadence: when new content is released and tested  
