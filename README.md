@@ -1,4 +1,4 @@
-**Core archive size**: 2.23TB (ZStandard)  
+**Core archive size**: 2.27TB (ZStandard)  
 **Supplementary archive size**: 269GB (ZStandard)  
 update cadence: when new content is released and tested  
 **[🌐TP Game Notes quick link](https://eggmansworld.github.io/TeknoParrot/)**
